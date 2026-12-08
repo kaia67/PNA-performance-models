@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+torch==2.10.0+cu128
+xgboost==3.0.0
+shap==0.47.2
+econml==0.16.0
+joblib==1.5.0
+threadpoolctl==3.6.0
+openpyxl==3.1.5
+nltk==3.9.1
+numba==0.61.2
+llvmlite==0.44.0
