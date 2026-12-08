@@ -1,6 +1,6 @@
 # PN/A numerical analyses
 
-Selected numerical workflows associated with manuscript WR117092. This deposit covers the supplied model and analysis routines, not every supplementary analysis. Each command requires an explicit selection; there is no batch reproduction command.
+Selected numerical workflows. This deposit covers the supplied model and analysis routines, not every supplementary analysis. Each command requires an explicit selection; there is no batch reproduction command.
 
 Use Python 3.13 and run from this directory:
 
